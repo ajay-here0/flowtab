@@ -1,0 +1,12 @@
+export const $=(s,r=document)=>r.querySelector(s);
+export const keyOf=u=>{try{const x=new URL(u);return x.origin+x.pathname+x.search}catch{return u}};
+export const fmt=ms=>{const m=Math.floor(ms/6e4);return m>=60?`${Math.floor(m/60)}h ${m%60}m`:m>0?`${m}m`:`${Math.floor(ms/1000)}s`};
+export const eff=p=>p?.override||p?.label||'unknown';
+export const NAMES={relevant:'Relevant',possible:'Possibly relevant',irrelevant:'Irrelevant',unknown:'Unknown'};
+export const badge=(l,sc)=>`<span class="badge ${l}">${NAMES[l]||'Untracked'}${sc!=null?' · '+sc:''}</span>`;
+export const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+export const send=(type,o={})=>chrome.runtime.sendMessage({type,...o});
+export const state=async()=>(await chrome.storage.local.get('ff')).ff||{};
+export const day=t=>new Date(t).toLocaleDateString('en-CA');
+export const onState=fn=>chrome.storage.onChanged.addListener(c=>c.ff&&fn(c.ff.newValue));
+export const theme=s=>document.documentElement.dataset.theme=s?.settings?.theme||'light';

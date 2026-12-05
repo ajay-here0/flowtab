@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head>
+<body class="popup">
+  <header>
+    <input id="search" type="search" placeholder="Search tabs by title, URL or category" autofocus>
+    <div class="bar">
+      <button id="group">Group tabs</button>
+      <button id="ungroup">Ungroup</button>
+      <button id="dupes">Close duplicates</button>
+      <button id="settings">Settings</button>
+    </div>
+    <div id="focus" class="row"><span id="focusText" class="name"></span><button id="dashboard">Dashboard</button></div>
+    <div id="alertRow" class="row" hidden><span id="alertText" class="name"></span><button id="back" class="primary">Back to task</button><button id="snooze">Snooze</button></div>
+    <section id="spaces">
+      <div class="row"><strong>Workspaces</strong><button id="save">Save this window</button></div>
+      <form id="saveForm" class="row" hidden>
+        <input id="spaceName" placeholder="Workspace name" required maxlength="40">
+        <button class="primary">Save</button><button type="button" id="cancel">Cancel</button>
+      </form>
+      <div id="spaceList"></div>
+    </section>
+    <div id="summary"></div>
+  </header>
+  <main id="list"></main>
+  <script type="module" src="popup.js"></script>
+</body></html>

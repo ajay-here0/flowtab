@@ -1,0 +1,25 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Tab Organizer settings</title><link rel="stylesheet" href="style.css"></head>
+<body class="options">
+  <h1>Duplicate alerts</h1>
+  <label><input type="checkbox" id="alerts"> Alert me when a duplicate tab is opened</label>
+  <h1>Workspaces</h1>
+  <p>Preset the pages that open together. One web address per line.</p>
+  <form id="spaceForm" class="stack">
+    <input id="spaceName" placeholder="Name, e.g. College project" required maxlength="40">
+    <textarea id="urls" rows="6" placeholder="github.com&#10;docs.google.com" required></textarea>
+    <div class="bar"><button class="primary">Save workspace</button><button type="reset">Clear</button></div>
+    <div id="error"></div>
+  </form>
+  <ul id="spaceList"></ul>
+  <h1>Custom rules</h1>
+  <p>Send a website to a category. Pick an existing category or type a new one. Your rules override the built-in ones.</p>
+  <form id="form">
+    <input id="site" placeholder="Website, e.g. hivemq.com" required>
+    <input id="category" list="names" placeholder="Category, e.g. IoT" required>
+    <datalist id="names"></datalist>
+    <button>Add rule</button>
+  </form>
+  <ul id="rules"></ul>
+  <script type="module" src="options.js"></script>
+</body></html>

@@ -1,0 +1,68 @@
+:root { color-scheme: light dark; --line: #8884; --hover: #8882; --accent: #2563eb; }
+body { font: 13px system-ui, sans-serif; margin: 0; background: Canvas; color: CanvasText; }
+.popup { width: 380px; min-height: 300px; }
+header { position: sticky; top: 0; background: Canvas; padding: 10px; border-bottom: 1px solid var(--line); }
+input { font: inherit; padding: 7px 9px; border: 1px solid var(--line); border-radius: 6px; box-sizing: border-box; }
+#search { width: 100%; }
+.bar { display: flex; gap: 6px; margin: 8px 0 6px; }
+button { font: inherit; cursor: pointer; padding: 5px 9px; border: 1px solid var(--line); border-radius: 6px; background: transparent; color: inherit; }
+button:hover { background: var(--hover); }
+#summary, .count, .empty { opacity: .65; }
+.empty { text-align: center; }
+summary { display: flex; align-items: center; gap: 8px; padding: 8px 10px; cursor: pointer; font-weight: 600; }
+.name { flex: 1; }
+.dot { width: 10px; height: 10px; border-radius: 50%; }
+.blue{background:#3b82f6}.purple{background:#a855f7}.red{background:#ef4444}.cyan{background:#06b6d4}.green{background:#22c55e}.pink{background:#ec4899}.orange{background:#f97316}.yellow{background:#eab308}.grey{background:#9ca3af}
+.tab { display: flex; align-items: center; padding: 0 6px 0 20px; }
+.tab.active { box-shadow: inset 3px 0 var(--accent); }
+.tab:hover { background: var(--hover); }
+.tab button { border: 0; }
+.open { flex: 1; display: flex; align-items: center; gap: 8px; min-width: 0; text-align: left; }
+.open img { width: 16px; height: 16px; }
+.title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.options { max-width: 600px; margin: 40px auto; padding: 0 16px; }
+form { display: flex; gap: 8px; flex-wrap: wrap; }
+ul { padding: 0; }
+li { display: flex; justify-content: space-between; align-items: center; list-style: none; padding: 8px 0; border-bottom: 1px solid var(--line); }
+#spaces { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 4px 0; margin-bottom: 6px; max-height: 170px; overflow-y: auto; }
+.row { display: flex; align-items: center; gap: 6px; padding: 3px 0; }
+.row strong, .row input, .row .name { flex: 1; min-width: 0; }
+.row .name { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+[hidden] { display: none !important; }
+button.primary { background: var(--accent); border-color: var(--accent); color: white; }
+button.primary:hover { background: #1d4ed8; }
+button.danger { color: #ef4444; border-color: #ef4444; }
+.mini { font-size: 11px; padding: 1px 7px; font-weight: normal; }
+.dialog { padding: 14px 18px; }
+.dialog h2 { margin: 0 0 8px; font-size: 16px; }
+.dialog p { margin: 4px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dialog #url { opacity: .65; }
+.dialog small, .dialog label { display: block; margin-top: 8px; }
+.stack { flex-direction: column; }
+textarea { font: inherit; padding: 8px; border: 1px solid var(--line); border-radius: 6px; resize: vertical; }
+#error { color: #ef4444; }
+li button { margin-left: 6px; }
+.bar button { white-space: nowrap; padding: 5px 7px; flex: auto; } .dialog .bar button { flex: none; }
+
+/* Theme: white, orange, black */
+:root { color-scheme: light; --line: #11111122; --hover: #ff7a0022; --accent: #ff7a00; }
+body { background: #fff; color: #111; }
+header { background: #111; color: #fff; border-bottom: 3px solid var(--accent); }
+header input { background: #fff; color: #111; border-color: #fff; }
+header button { border-color: #ffffff55; }
+header button:hover { background: #ff7a0044; border-color: var(--accent); }
+header #spaces { border-color: #ffffff30; }
+header #spaces strong { color: var(--accent); }
+input:focus, textarea:focus, button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+button.primary, header button.primary { background: var(--accent); border-color: var(--accent); color: #111; font-weight: 600; }
+button.primary:hover, header button.primary:hover { background: #ff9533; }
+button.danger, header button.danger { color: var(--accent); border-color: var(--accent); }
+summary { border-bottom: 1px solid var(--line); }
+summary::marker { color: var(--accent); }
+.count { opacity: 1; background: #111; color: #fff; border-radius: 10px; padding: 0 7px; font-size: 11px; }
+.mini:hover { border-color: var(--accent); }
+.close:hover { color: #c25500; }
+.options h1 { font-size: 18px; border-left: 5px solid var(--accent); padding-left: 10px; margin-top: 28px; }
+.dialog { border-top: 6px solid var(--accent); }
+#error { color: #b34700; }
